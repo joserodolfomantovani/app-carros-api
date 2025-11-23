@@ -1,5 +1,5 @@
 import React from 'react';
-import { Image, Text, View } from 'react-native';
+import { Button, Image, Text, View } from 'react-native';
 import { styles } from './styles';
 import Logo from '../../../assets/logo.png';
 import { Divider } from '../Divider';
@@ -31,6 +31,16 @@ const renderCarImage = () => (
 
 )
 
+const renderPriceControls = () => (
+<View style = {styles.priceLabelContainer}>
+<Button title='<' color={"#01A6B3"} onPress={() => {}}/>
+<Text style = {styles.priceLabel} >Valor</Text>
+<Button title='>' color={"#01A6B3"} onPress={() => {}}/>
+
+</View>
+
+)
+
 
   return (
    <View style={styles.imageContainer}>
@@ -40,6 +50,7 @@ const renderCarImage = () => (
     {renderCarImage()}
       <Divider/>
     <BuyButton/>
+    {renderPriceControls()}
        </View>
   );
 }
