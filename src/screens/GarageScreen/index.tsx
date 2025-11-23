@@ -4,7 +4,7 @@ import { CardView } from '../../components/CardView';
 
 export default function GarageScreen() {
  return (
-   <View style={styles.container}>ß
+   <View style={styles.container}>
     <View style={styles.cameraBox}> 
 
 <View style={[styles.triangleCorner]}></View>
